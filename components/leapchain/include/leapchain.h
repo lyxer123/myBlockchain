@@ -1,4 +1,5 @@
-#pragma once
+#ifndef LEAPCHAIN_H_
+#define LEAPCHAIN_H_
 
 #include <array>
 #include <cstddef>
@@ -69,3 +70,5 @@ bool verify_pow_suffix(const BlockHeader &target,
                        size_t min_pow_blocks);
 
 }  // namespace leapchain
+
+#endif  // LEAPCHAIN_H_

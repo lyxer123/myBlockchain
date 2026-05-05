@@ -1,4 +1,4 @@
-#include "leapchain.hpp"
+#include "leapchain.h"
 
 #include <algorithm>
 #include <cstring>
